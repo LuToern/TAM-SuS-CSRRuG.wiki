@@ -4,7 +4,7 @@ TAM statistical tests
 I start with the only TAM I found on gitHub: https://github.com/pafh/master_thesis
 
 
-Rangkorrelationen: 
+Rangkorrelationen with a t-test: 
 ## # Pearson's r correlation / # Kendall's tau  / # Spearman's rho correlation
 cor.test(PEOUavg, IBUIavg, alternative = c("greater"), method=c("pearson"))  
 cor.test(PEOUavg, IBUIavg,alternative = c("greater"), method=c("kendall"))  
