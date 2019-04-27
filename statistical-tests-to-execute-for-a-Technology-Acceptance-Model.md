@@ -1,5 +1,3 @@
-TAM statistical tests
-
 
 I start with the only TAM I found on gitHub: https://github.com/pafh/master_thesis
 
