@@ -26,6 +26,8 @@ to have correlations (in R): https://www.youtube.com/watch?v=bYSWm0lddMI (this g
 
 cor.test - Description: Test for association between paired samples, using one of Pearson's product moment correlation coefficient, Kendall's tau or Spearman's rho.
 
+Signifikanztests: Der t-Test prüft, ob signifikatner Einluss der einzelnen vAriablen Xi auf Y besteht. Die Nullhypothese ist, dass in der Grundgesamtheit kein linearer Zusammenhang zwischen X und y besteht. Der F-Test (R² bez. noch besser adj. R²) prüft, ob das für die Stichporbe berechnete Bestimmteitsmaß mehr als zufällig und allgemein gültig ist. https://www.youtube.com/watch?v=2w5iDM6dxkw
+
 ## Multiple Regression: 
 In the example:
 glmstat <- lm(IBUIavg ~ PEOUavg+PUavg+IEavg+INNOavg+PPCavg) # OLS regression <- warum auch immer OLS genannt?
